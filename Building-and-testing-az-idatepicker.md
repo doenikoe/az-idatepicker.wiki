@@ -2,8 +2,9 @@ This page describes how to set up your development environment to build and test
 
 * [Prerequisite Software](#prerequisite-software)
 * [Getting the Sources](#getting-the-sources)
-* [Installing sass](#installing-sass)
+* [Installing SASS](#installing-SASS)
 * [Installing NPM Modules](#installing-npm-modules)
+* [Preparing development files](#preparing-development-files)
 * [Building](#building)
 
 ## Prerequisite Software
@@ -34,7 +35,7 @@ cd az-idatepicker
 # Add the main az-idatepicker repository as an upstream remote to your repository:
 git remote add upstream https://github.com/doenikoe/az-idatepicker.git
 ```
-## Installing sass
+## Installing SASS
 ```shell
 # install sass css pre-processor
 gem install sass
@@ -53,7 +54,8 @@ run the script bellow at the top of your project directory (where the package.js
 npm install
 ```
 
-your project's directory structure now should be like this:
+## Preparing Development Files
+after all task above completed, your project's directory structure should be like this:
 ```
 az-idatepicker
 |---src
@@ -74,7 +76,43 @@ az-idatepicker
 |   tsconfig.json
 |   .gitignore
 |   node_modules
----- ....
+|---....
+```
+### Download all development files required
+
+Download it from devel-files branch or click [here](https://github.com/doenikoe/az-idatepicker/archive/devel-files.zip) to get the latest zip file containing all necessary development files. After you extract the zip, put all file/folder into root project directory so that your project directory structure now should be like this:
+```
+|---src
+|   |---app
+|   |   |---component
+|   |   |   |   app.component.ts
+|   |   |   app.module.ts
+|   |   |   index.html  
+|   |   bourbon
+|   |   ... 
+|   |   component
+|   |   .... 
+|   |   directive
+|   |   ... 
+|   |   idatepicker.module.ts
+|   |   vendor.ts
+|   |   main.ts
+|   |   polyfills.ts
+|   CHANGELOG.md
+|   index.d.ts
+|   LICENSE
+|   package.json
+|   screenshot.png
+|   tsconfig.json
+|   .gitignore
+|   node_modules
+|---....
+```
+
+# Building
+Run the following command to build az-idatepicker (all builded resources will be placed inside directory `dist_dev`)
+```shell
+npm run-script dev
 ```
 
 
